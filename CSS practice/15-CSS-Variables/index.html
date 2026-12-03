@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root {
+            --color: powderblue;
+            --seccolor: pink
+        }
+
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        nav {
+            background-color: var(--color);
+            color: var(--seccolor);
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            padding: 20px;
+        }
+
+        ul li {
+
+            padding: 12px;
+        }
+
+        ul li:first-child {
+            background-color: orange;
+            color: black;
+        }
+
+        .container {
+
+            --color: rgb(19, 205, 230);
+            --seccolor: rgb(255, 255, 255);
+            margin: 12px;
+            background-color: var(--color);
+            color: var(--seccolor);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+    <div class="container">
+        My name is Amna Shahzad.
+    </div>
+</body>
+
+</html>
