@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Color Website</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+      :root{
+        --color:rgb(255, 0, 0);
+        --seccolor:rgb(0, 0, 0);
+        --textcolor:white;
+      }
+      .navbar{
+        background-color: var(--color);
+        color: var(--textcolor);
+        display: flex;
+        text-align: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        flex-wrap: wrap;
+      }
+      .logo{
+        font-size: 30px;
+        font-weight: bold;
+      }
+      .links{
+        list-style: none;
+        display: flex;
+       gap: 20px;
+      }
+      .links li a{
+        font-size: 20px;
+        text-decoration: none;
+        color: var(--textcolor);
+      }
+    .links a:hover{
+        color: var(--seccolor);
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Exercise4</div>
+        <ul class="links"> 
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
