@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>study-card.html</title>
+    <style>
+        .card{
+            background-color:pink;
+            padding: 10px;
+            margin: 20px;
+            border: 2px solid maroon;
+            border-radius: 35px;
+            width: 20vw;
+        }
+        .card::before{
+            content: "⭐ Top Students";
+        }
+        :first-child::first-letter{
+            font-size: 23px;
+            color: aquamarine;
+        }
+        
+       .card :nth-child(2) {
+    background-color:brown;
+}
+
+       .card :nth-child(3){
+            background-color: yellow;
+        }
+       .card :nth-child(4){
+            background-color: thistle;
+            
+        }
+       .card :nth-child(5){
+            background-color: aqua;
+        }
+        [data-status="done"]{
+            color: green;
+            text-decoration: underline;
+        }
+     p:hover{
+        color: rgb(20, 5, 232);
+     }
+     ::selection{
+        background-color: black;
+        color: aqua;
+     }
+    </style>
+
+</head>
+<body>
+     <div class="card">
+        <h2>Amna's Study Goals</h2>
+        <p>Learn HTML basics and tags</p>
+        <p data-status="done">Master CSS Selectors</p>
+        <p>Practice Pseudo-elements</p>
+        <p>Sleep on time tonight</p>
+    </div>
+</body>
+</html>
