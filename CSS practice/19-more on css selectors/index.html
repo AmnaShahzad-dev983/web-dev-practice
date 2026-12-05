@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+      .container p:first-child{
+        background-color: orange;
+      }
+      .container p:nth-child(2){
+        background-color: aqua;
+      }
+   
+    
+       .box{
+        border: 2px solid maroon;
+        padding: 2px;
+       }
+       .box1::first-line{
+        color: white;
+       }
+       .box2::first-letter{
+        color: rgb(9, 0, 128);
+        font-size: 50px;
+       }
+       [data-color=primary]{
+        background-color: blueviolet;
+        color: white;
+        margin-top: 32px;
+        padding-top: 32px;
+       }
+    .container::selection{
+        background-color: black;
+        color: aqua;
+    }
+    .box *{
+        color: blue;
+        background-color: black;
+    }
+    .container::before{
+        content: "amna is a good girl";
+    }
+    .container::after{
+        content: "My name is Amna Shahzad";
+    }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <p class="box box1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam adipisci laboriosam ab natus dolor voluptatum vero amet consequatur! Hic rem, debitis minima provident ipsam deserunt incidunt tempora molestias nobis quisquam vitae consectetur. Tempore possimus fugiat iste consectetur mollitia impedit aliquam sint voluptatem! Laudantium, cumque hic!</p>
+        <p class="box box2">seconde box<p>
+        <p data-color="primary" class="box box3">third box</p>
+    </div>
+    amna shahzad
+    
+</body>
+</html>
