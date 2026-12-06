@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .containers{
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction:row;
+            flex-wrap: wrap;
+            align-content: center;
+           gap: 20px 16px;
+        }
+        .box{
+            border: 2px solid black;
+            height: 30px;
+            width: 20px;
+            margin: 5px;
+            background-color: thistle;
+            align-content: center;
+           
+         
+        }
+        .box1{
+            flex-shrink: 2;
+            align-self: flex-start;
+            order: 1;
+        }
+        .box5{
+            align-self: flex-end;
+            order: 5;
+        }
+        .box3{
+            order: 10;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="containers">
+        <div class="box box1 ">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+     
+    </div>
+</body>
+</html>
