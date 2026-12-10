@@ -1,0 +1,54 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color:lightgray;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.login{
+    background-color: white;
+    width: 340px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: -2px 5px 5px 5px rgb(176, 175, 175);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.login h2{
+    text-align: center;
+    font-size: 40px;
+    font-style: italic;
+}
+.login input {
+    width: 250px;
+    padding: 10px;
+    border-radius: 8px;
+    border:1px solid #ccc;
+}
+.login button{
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.login button:hover{
+    background-color: rgb(0, 204, 255);
+    color: blue;
+}
+.login p{
+    text-align: center;
+    font-size: 14px;
+}
+.login p a{
+    text-decoration: none;
+    font-weight: bold;
+}
