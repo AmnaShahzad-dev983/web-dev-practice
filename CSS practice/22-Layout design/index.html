@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Design</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        :root{
+            --primarycolor:rgb(255, 132, 0);
+            --seccolor:rgb(236, 155, 84);
+            --textcolor:black;
+            --color:rgb(247, 247, 147);
+        }
+        body{
+            background-color: var(--color);
+        }
+        header{
+            position: sticky;
+            z-index: 100;
+            top: 0;
+        }
+        nav{
+            background-color: var(--primarycolor);
+            display: flex;
+            justify-content: space-between;
+          padding: 0px 5px;
+            
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+            justify-content: flex-end;
+            gap: 30px;
+        }
+        li a{
+            text-decoration: none;
+            color: var(--textcolor);
+            font-size: 30px;
+            padding: 5px 5px;
+           
+        }
+       .logo{
+        font-size: 40px;
+        font-weight: bold;
+        padding: 10px 5px;
+       }
+       .containers{
+        display: flex;
+        justify-content: space-around;
+        
+       }
+       .box{
+        border: 2px solid black;
+        width: 30vw;
+        height: 60vh;
+        align-items: center;
+        margin: 10px 122px;
+        background-color: var(--seccolor);
+        align-content: center;
+        padding: 10px;
+       }
+       .icon{
+        position: fixed;
+           bottom: 30px; 
+             right: 30px;
+        font-size: 60px;
+        right: 50px;
+       }
+       .navbar2{
+        background-color: var(--primarycolor);
+        height: 100px;
+        margin-top: 100px;
+       }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Exercise5</div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="containers">
+       <div class="box box1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus hic recusandae quis dolor laborum iste commodi id minima reiciendis, laudantium accusantium quibusdam aliquam voluptatem? Atque rem numquam hic aperiam. Voluptatibus sapiente odit consequuntur animi nulla. Nulla consequuntur quis laboriosam accusantium quae. Aspernatur ducimus sequi temporibus quia itaque eos voluptate laboriosam consectetur repellat minima harum reiciendis nesciunt fuga, facilis nulla, debitis aperiam culpa delectus voluptatum perferendis! Porro sequi quod rerum aliquam qui fugiat ipsam earum vel molestias, sed suscipit maiores impedit repellat, ratione nesciunt corrupti unde dolor quia minima tenetur perspiciatis nihil deleniti officiis assumenda! Nobis saepe iste nemo commodi voluptas?</div>
+       <div class="box box2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed neque explicabo culpa illum distinctio id optio et mollitia alias dolorem perspiciatis unde tempore facilis harum asperiores esse cupiditate, natus molestiae consequatur ducimus ipsa? Dolor minima porro, ratione at soluta itaque dolorum optio doloribus. Ipsum soluta amet dolores natus doloremque deserunt illo quam ducimus. Natus voluptatibus placeat esse molestias laborum temporibus nam sit recusandae quo voluptate fugiat ex autem, nulla nemo velit est eius sint molestiae? Ab, dignissimos aut. Officiis laudantium vero fuga consectetur, numquam animi expedita doloribus aut soluta laboriosam nihil accusantium, dignissimos, molestiae recusandae consequatur ipsa sequi earum nostrum!</div>
+       <div class="icon">🗯</div>
+    </main>
+    <footer>
+        <nav class="navbar2">
+        </nav>
+    </footer>
+</body>
+</html>
