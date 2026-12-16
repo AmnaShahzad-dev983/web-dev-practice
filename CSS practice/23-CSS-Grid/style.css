@@ -13,3 +13,8 @@
   border-radius: 8px;
   font-family: Arial, sans-serif;
 }
+
+.item1 {
+  grid-column: span 2;
+  background-color: #2563eb;
+}
